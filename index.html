@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Learning Game - Learn English While Having Fun</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Main Menu -->
+    <div id="main-menu" class="screen active">
+        <div class="container">
+            <header>
+                <h1>🎓 Learn English</h1>
+                <p class="subtitle">Choose a game to start</p>
+            </header>
+            <div class="games-grid">
+                <button class="game-card" data-game="bingo">
+                    <div class="game-icon">🎯</div>
+                    <h2>Bingo</h2>
+                    <p>Translate words and complete your card</p>
+                </button>
+                <button class="game-card" data-game="completar">
+                    <div class="game-icon">📝</div>
+                    <h2>Complete Sentences</h2>
+                    <p>Complete the sentences with the correct words</p>
+                </button>
+                <button class="game-card" data-game="sopa">
+                    <div class="game-icon">🔍</div>
+                    <h2>Word Search</h2>
+                    <p>Find the hidden words in the grid</p>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bingo Screen -->
+    <div id="bingo-screen" class="screen">
+        <div class="container">
+            <header class="game-header">
+                <button class="btn-back" onclick="showMainMenu()">← Back to Menu</button>
+                <h1>🎯 Translation Bingo</h1>
+            </header>
+            <div class="game-content">
+                <div class="bingo-controls">
+                    <button class="btn-primary" onclick="BingoGame.startNewGame()">New Game</button>
+                    <div class="call-display">
+                        <div class="call-word" id="call-word">-</div>
+                        <div class="call-translation" id="call-translation">Click "New Game" to start</div>
+                    </div>
+                    <button class="btn-secondary" onclick="BingoGame.callNext()">Next Word</button>
+                </div>
+                <div class="bingo-board-container">
+                    <div id="bingo-board" class="bingo-board"></div>
+                </div>
+                <div class="bingo-feedback" id="bingo-feedback"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Complete Sentences Screen -->
+    <div id="completar-screen" class="screen">
+        <div class="container">
+            <header class="game-header">
+                <button class="btn-back" onclick="showMainMenu()">← Back to Menu</button>
+                <h1>📝 Complete Sentences</h1>
+            </header>
+            <div class="game-content">
+                <div class="words-bank" id="words-bank">
+                    <h3>Available words:</h3>
+                    <div class="words-container" id="words-container"></div>
+                </div>
+                <div class="sentence-area">
+                    <div class="sentence-display" id="sentence-display"></div>
+                    <div class="sentence-feedback" id="sentence-feedback"></div>
+                    <button class="btn-primary" onclick="CompletarGame.checkAnswer()">Check Answer</button>
+                    <button class="btn-secondary" onclick="CompletarGame.nextSentence()">Next Sentence</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Word Search Screen -->
+    <div id="sopa-screen" class="screen">
+        <div class="container">
+            <header class="game-header">
+                <button class="btn-back" onclick="showMainMenu()">← Back to Menu</button>
+                <h1>🔍 Word Search</h1>
+            </header>
+            <div class="game-content">
+                <div class="sopa-layout">
+                    <div class="sopa-words-list">
+                        <h3>Words to find:</h3>
+                        <ul id="words-list"></ul>
+                    </div>
+                    <div class="sopa-grid-container">
+                        <div id="sopa-grid" class="sopa-grid"></div>
+                        <div class="sopa-feedback" id="sopa-feedback"></div>
+                        <button class="btn-primary" onclick="SopaGame.startNewGame()">New Game</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+    <script src="bingo.js"></script>
+    <script src="completar.js"></script>
+    <script src="sopa.js"></script>
+</body>
+</html>
+

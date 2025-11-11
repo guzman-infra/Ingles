@@ -1,0 +1,126 @@
+{
+  "bingo": [
+    {"spanish": "computadora", "english": "computer"},
+    {"spanish": "teclado", "english": "keyboard"},
+    {"spanish": "ratón", "english": "mouse"},
+    {"spanish": "monitor", "english": "monitor"},
+    {"spanish": "pantalla", "english": "screen"},
+    {"spanish": "procesador", "english": "processor"},
+    {"spanish": "memoria", "english": "memory"},
+    {"spanish": "disco duro", "english": "hard drive"},
+    {"spanish": "software", "english": "software"},
+    {"spanish": "hardware", "english": "hardware"},
+    {"spanish": "programa", "english": "program"},
+    {"spanish": "aplicación", "english": "application"},
+    {"spanish": "archivo", "english": "file"},
+    {"spanish": "carpeta", "english": "folder"},
+    {"spanish": "ventana", "english": "window"},
+    {"spanish": "botón", "english": "button"},
+    {"spanish": "menú", "english": "menu"},
+    {"spanish": "icono", "english": "icon"},
+    {"spanish": "enlace", "english": "link"},
+    {"spanish": "página web", "english": "webpage"},
+    {"spanish": "navegador", "english": "browser"},
+    {"spanish": "correo electrónico", "english": "email"},
+    {"spanish": "contraseña", "english": "password"},
+    {"spanish": "usuario", "english": "user"},
+    {"spanish": "red", "english": "network"},
+    {"spanish": "servidor", "english": "server"},
+    {"spanish": "cliente", "english": "client"},
+    {"spanish": "base de datos", "english": "database"},
+    {"spanish": "algoritmo", "english": "algorithm"},
+    {"spanish": "código", "english": "code"}
+  ],
+  "frases": [
+    {
+      "frase": "I need to restart my ___ to fix the ___",
+      "palabras": ["computer", "problem", "keyboard", "screen"],
+      "respuesta": ["computer", "problem"]
+    },
+    {
+      "frase": "The ___ is running slow because there is not enough ___",
+      "palabras": ["program", "memory", "software", "processor"],
+      "respuesta": ["program", "memory"]
+    },
+    {
+      "frase": "I saved the ___ in my ___ folder",
+      "palabras": ["file", "documents", "program", "desktop"],
+      "respuesta": ["file", "documents"]
+    },
+    {
+      "frase": "Click the ___ button to open the ___ menu",
+      "palabras": ["start", "settings", "close", "window"],
+      "respuesta": ["start", "settings"]
+    },
+    {
+      "frase": "I need to check my ___ using my web ___",
+      "palabras": ["email", "browser", "password", "server"],
+      "respuesta": ["email", "browser"]
+    },
+    {
+      "frase": "The ___ connects to the ___ to access the internet",
+      "palabras": ["client", "server", "computer", "network"],
+      "respuesta": ["client", "server"]
+    },
+    {
+      "frase": "I wrote the ___ using a programming ___",
+      "palabras": ["code", "language", "program", "file"],
+      "respuesta": ["code", "language"]
+    },
+    {
+      "frase": "The ___ stores data in the ___",
+      "palabras": ["application", "database", "program", "server"],
+      "respuesta": ["application", "database"]
+    },
+    {
+      "frase": "I need to enter my ___ and ___ to log in",
+      "palabras": ["username", "password", "email", "user"],
+      "respuesta": ["username", "password"]
+    },
+    {
+      "frase": "The ___ uses an efficient ___ to solve the problem",
+      "palabras": ["software", "algorithm", "program", "code"],
+      "respuesta": ["software", "algorithm"]
+    },
+    {
+      "frase": "I opened a new ___ in my web ___",
+      "palabras": ["tab", "browser", "window", "link"],
+      "respuesta": ["tab", "browser"]
+    },
+    {
+      "frase": "The ___ displays the output on the ___",
+      "palabras": ["program", "screen", "software", "monitor"],
+      "respuesta": ["program", "screen"]
+    }
+  ],
+  "sopa": [
+    {
+      "palabras": ["computer", "keyboard", "mouse", "monitor", "screen"],
+      "pistas": ["Machine that processes data", "Input device with keys", "Pointing device", "Display device", "Visual output surface"]
+    },
+    {
+      "palabras": ["software", "hardware", "program", "application", "code"],
+      "pistas": ["Programs and data", "Physical components", "Set of instructions", "Software for specific task", "Programming instructions"]
+    },
+    {
+      "palabras": ["file", "folder", "window", "menu", "icon"],
+      "pistas": ["Data storage unit", "Directory container", "Application interface", "List of options", "Visual representation"]
+    },
+    {
+      "palabras": ["network", "server", "client", "database", "browser"],
+      "pistas": ["Connected computers", "Provides services", "Receives services", "Organized data storage", "Web navigation tool"]
+    },
+    {
+      "palabras": ["processor", "memory", "algorithm", "password", "username"],
+      "pistas": ["CPU component", "RAM storage", "Problem-solving steps", "Security code", "Login identifier"]
+    },
+    {
+      "palabras": ["email", "link", "webpage", "internet", "website"],
+      "pistas": ["Electronic mail", "URL reference", "Web document", "Global network", "Collection of pages"]
+    },
+    {
+      "palabras": ["hardware", "software", "keyboard", "monitor", "mouse"],
+      "pistas": ["Physical parts", "Programs", "Typing device", "Display screen", "Cursor control"]
+    }
+  ]
+}
